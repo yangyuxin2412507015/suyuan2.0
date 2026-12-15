@@ -1,0 +1,17 @@
+{
+  "name": "chaintrace-backend",
+  "version": "2.0.0",
+  "description": "链溯 ChainTrace 业务后端（Express）",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node ./src/index.js",
+    "ceshi": "node ./tools/ceshiBackend.js",
+    "shuju": "node ./tools/zaishuShuju.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "ethers": "^6.13.0",
+    "express": "^5.1.0",
+    "multer": "^2.0.0"
+  }
+}

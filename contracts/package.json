@@ -1,0 +1,15 @@
+{
+  "name": "chaintrace-contracts",
+  "version": "2.0.0",
+  "description": "链溯 ChainTrace 凭证合约（Solidity + Hardhat）",
+  "scripts": {
+    "compile": "hardhat compile",
+    "node": "hardhat node --port 8546",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.0"
+  }
+}

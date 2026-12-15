@@ -1,0 +1,18 @@
+{
+  "name": "chaintrace-chain",
+  "version": "2.0.0",
+  "description": "链溯 ChainTrace 存证联盟链节点（自写 Node.js P2P 链）",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node ./src/index.js",
+    "node:gongyingshang": "node ./src/index.js --juese gongyingshang --p2p 3727 --api 3101",
+    "node:wuliu": "node ./src/index.js --juese wuliu --p2p 3728 --api 3102 --peers 127.0.0.1:3727",
+    "node:haiguan": "node ./src/index.js --juese haiguan --p2p 3729 --api 3103 --peers 127.0.0.1:3727,127.0.0.1:3728",
+    "shuru": "node ./tools/shuruShanglian.js",
+    "test": "node ./tools/ziJian.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

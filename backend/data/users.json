@@ -1,0 +1,88 @@
+[
+  {
+    "zhanghao": "gongyingshang",
+    "xingming": "张伟",
+    "juese": "gongyingshang",
+    "mimaHash": "scrypt$bde754320b62f84c4d2b0771c554040d$34e6fd30a8316ed5730005e8e371ebe5ace50990837a1dcc4ef9759d20d37297b9d57d1c57c23778916452c1b594ddfb2cb320129f8048b019f02a5fb21b3fe0",
+    "chuangjianShijian": "2026/12/13 14:01:06",
+    "leixing": "yanshi"
+  },
+  {
+    "zhanghao": "wuliu",
+    "xingming": "李娜",
+    "juese": "wuliu",
+    "mimaHash": "scrypt$d1b0b8d437bd1290beef7708294d7c31$7d76ad307535e784119b4912010aaeb33158c1615b6e584ea079cb94335d57dd2f3a9c8a4792bc5eda17ae8e45361b0c682c535c9745751d097383634a550c44",
+    "chuangjianShijian": "2026/12/13 14:01:06",
+    "leixing": "yanshi"
+  },
+  {
+    "zhanghao": "haiguan",
+    "xingming": "王强",
+    "juese": "haiguan",
+    "mimaHash": "scrypt$b4f9594fea69317f6222daf27b646a95$4ed422fd898c3fad8cd23f3a9fd4858ec5706ab35a89eafa4416bd788b7443371d79ba2bd7d5912799c85239b603da5b2a002509007c7b9f94deaa58d44683c2",
+    "chuangjianShijian": "2026/12/13 14:01:06",
+    "leixing": "yanshi"
+  },
+  {
+    "zhanghao": "jianguan",
+    "xingming": "赵敏",
+    "juese": "jianguan",
+    "mimaHash": "scrypt$4f454e870767102430b98125c7527a1f$d3c596e5f4f94d4d7178c445a5e364d3396a1fcdcae9bda8a4d32a420a60ab7a8d582eee62f3d12e3a8dc515aa614c0e41cccb37fcdcf6d1972dec33d39173f3",
+    "chuangjianShijian": "2026/12/13 14:01:06",
+    "leixing": "yanshi"
+  },
+  {
+    "zhanghao": "孙和彤",
+    "xingming": "孙和彤",
+    "juese": "gongyingshang",
+    "leixing": "chengyuan",
+    "xuehao": "2412507017",
+    "mimaHash": "scrypt$23d9129d579878722e33ae1fd7304834$aaf51a71c645fcd88cb7ba86cbc9509faaaafcc1b42abb7794f633248440ec28b661613a7fbaa2926d00c959944ae299ce90d722b17ace2b47f7ce573f282122",
+    "chuangjianShijian": "2026/12/13 14:34:11"
+  },
+  {
+    "zhanghao": "盖英杰",
+    "xingming": "盖英杰",
+    "juese": "gongyingshang",
+    "leixing": "chengyuan",
+    "xuehao": "2412507013",
+    "mimaHash": "scrypt$87b5e8f64df4f3c12bd412943513f0dd$aba4874b509ff40b80935b3bd35e24ba04b159892b83c6b2bfc578e9eea3ca9c1ab18d9f2208185b2b03a452216bb1567660a60032a0abb5c7a9f222a3d88dd9",
+    "chuangjianShijian": "2026/12/13 14:34:11"
+  },
+  {
+    "zhanghao": "王慧",
+    "xingming": "王慧",
+    "juese": "wuliu",
+    "leixing": "chengyuan",
+    "xuehao": "2412507016",
+    "mimaHash": "scrypt$c85f623c3c4e999bf52379235192ac1b$0db166d52f698d29157fb31231ecdb8c3eafaf57b90c8480a7473710fc7ac8dc85333b0eb638a1db49a07102131098fdc7ae84051454b66ad68acad5d30dd471",
+    "chuangjianShijian": "2026/12/13 14:34:11"
+  },
+  {
+    "zhanghao": "杨雨欣",
+    "xingming": "杨雨欣",
+    "juese": "wuliu",
+    "leixing": "chengyuan",
+    "xuehao": "2412507015",
+    "mimaHash": "scrypt$b992a27528e96a8d50d8cec4d1c8e9c5$bef6e87b7dd577ab5747e1e89250dcd078091ae10e811e4956ce0837aa389781b3ea37d1dfae9352e31c6c942f4fe3ff1ee045ce2efa8bd45c7133ee92bf0e08",
+    "chuangjianShijian": "2026/12/13 14:34:11"
+  },
+  {
+    "zhanghao": "刘千赫",
+    "xingming": "刘千赫",
+    "juese": "haiguan",
+    "leixing": "chengyuan",
+    "xuehao": "2412507018",
+    "mimaHash": "scrypt$215c97b24e759be8a0bd00ce03db62df$87664674dc286783bcbec728f15ce8b181f63326572810ae865776e3890a5d9a5f9437c6e2f68cecfdb7acc17c9e1ad46e241d44b0b96888a54e83a10af6bc9a",
+    "chuangjianShijian": "2026/12/13 14:34:11"
+  },
+  {
+    "zhanghao": "徐浩然",
+    "xingming": "徐浩然",
+    "juese": "jianguan",
+    "leixing": "chengyuan",
+    "xuehao": "2412507037",
+    "mimaHash": "scrypt$e8bbe2e380618c479e84911dca1c3b17$e1c3e0c0120a183ac64f9fd3256b744502492efb01cc406954694f187200827aef7799092be8adaf80be3ba7ba5d677d0ca7ed785b1b6e36e7d976617ea51eb2",
+    "chuangjianShijian": "2026/12/13 14:34:11"
+  }
+]

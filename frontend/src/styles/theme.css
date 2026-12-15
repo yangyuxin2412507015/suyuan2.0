@@ -1,0 +1,290 @@
+/* ============================================================
+   链溯 ChainTrace 设计令牌与全局样式
+   深色控制台为默认主题，html.light 切换为浅色
+   ============================================================ */
+
+:root {
+  --ct-bg: #080d1a;
+  --ct-bg-soft: #0d1426;
+  --ct-panel: #121b30;
+  --ct-panel-2: #17223b;
+  --ct-border: rgba(148, 163, 184, 0.14);
+  --ct-border-strong: rgba(148, 163, 184, 0.28);
+  --ct-text: #e8eef8;
+  --ct-text-2: #a3b3cc;
+  --ct-text-3: #6f819c;
+  --ct-accent: #3b82f6;
+  --ct-accent-2: #22d3ee;
+  --ct-ok: #34d399;
+  --ct-warn: #fbbf24;
+  --ct-bad: #f87171;
+  --ct-violet: #a78bfa;
+  --ct-shadow: 0 12px 32px rgba(0, 0, 0, 0.38);
+  --ct-radius: 14px;
+  --ct-radius-sm: 10px;
+  --ct-mono: ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace;
+
+  /* Element Plus 主题变量跟随 */
+  --el-color-primary: #3b82f6;
+  --el-border-radius-base: 10px;
+  --el-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+html.light {
+  --ct-bg: #f3f6fc;
+  --ct-bg-soft: #eaf0fa;
+  --ct-panel: #ffffff;
+  --ct-panel-2: #f7f9fd;
+  --ct-border: rgba(15, 23, 42, 0.09);
+  --ct-border-strong: rgba(15, 23, 42, 0.18);
+  --ct-text: #0f172a;
+  --ct-text-2: #475569;
+  --ct-text-3: #94a3b8;
+  --ct-accent: #2563eb;
+  --ct-accent-2: #0891b2;
+  --ct-ok: #059669;
+  --ct-warn: #d97706;
+  --ct-bad: #dc2626;
+  --ct-violet: #7c3aed;
+  --ct-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+  --el-color-primary: #2563eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--el-font-family);
+  background:
+    radial-gradient(1200px 600px at 8% -10%, rgba(59, 130, 246, 0.16), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgba(34, 211, 238, 0.12), transparent 55%),
+    var(--ct-bg);
+  color: var(--ct-text);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 滚动条：细、低对比 */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--ct-border-strong);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ---------------- 通用版式 ---------------- */
+
+.ct-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ct-page-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ct-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.ct-sub {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--ct-text-2);
+}
+
+.ct-card {
+  background: linear-gradient(180deg, var(--ct-panel) 0%, var(--ct-panel-2) 100%);
+  border: 1px solid var(--ct-border);
+  border-radius: var(--ct-radius);
+  box-shadow: var(--ct-shadow);
+}
+
+.ct-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--ct-border);
+  font-weight: 600;
+}
+
+.ct-card-body {
+  padding: 16px 18px;
+}
+
+.ct-card-sub {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--ct-text-3);
+}
+
+.ct-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.ct-mono {
+  font-family: var(--ct-mono);
+  font-size: 12px;
+}
+
+.ct-num {
+  font-variant-numeric: tabular-nums;
+}
+
+.ct-muted {
+  color: var(--ct-text-2);
+}
+
+.ct-dim {
+  color: var(--ct-text-3);
+}
+
+/* ---------------- 状态胶囊 ---------------- */
+
+.ct-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.ct-pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.ct-pill.ok {
+  color: var(--ct-ok);
+  background: color-mix(in srgb, var(--ct-ok) 14%, transparent);
+  border-color: color-mix(in srgb, var(--ct-ok) 32%, transparent);
+}
+
+.ct-pill.warn {
+  color: var(--ct-warn);
+  background: color-mix(in srgb, var(--ct-warn) 14%, transparent);
+  border-color: color-mix(in srgb, var(--ct-warn) 32%, transparent);
+}
+
+.ct-pill.bad {
+  color: var(--ct-bad);
+  background: color-mix(in srgb, var(--ct-bad) 14%, transparent);
+  border-color: color-mix(in srgb, var(--ct-bad) 32%, transparent);
+}
+
+.ct-pill.info {
+  color: var(--ct-accent-2);
+  background: color-mix(in srgb, var(--ct-accent-2) 14%, transparent);
+  border-color: color-mix(in srgb, var(--ct-accent-2) 32%, transparent);
+}
+
+@keyframes ctMaichong {
+  0%, 100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, currentColor 55%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 5px transparent;
+  }
+}
+
+.ct-maichong {
+  animation: ctMaichong 2.2s ease-in-out infinite;
+}
+
+/* ---------------- 表格与空态 ---------------- */
+
+.ct-empty {
+  padding: 34px 0;
+  text-align: center;
+  color: var(--ct-text-3);
+  font-size: 13px;
+}
+
+.el-table {
+  --el-table-bg-color: transparent;
+  --el-table-tr-bg-color: transparent;
+  --el-table-header-bg-color: transparent;
+  --el-table-border-color: var(--ct-border);
+  --el-table-text-color: var(--ct-text);
+  --el-table-header-text-color: var(--ct-text-2);
+  --el-table-row-hover-bg-color: color-mix(in srgb, var(--ct-accent) 10%, transparent);
+  background: transparent;
+}
+
+.el-table th.el-table__cell {
+  font-weight: 600;
+}
+
+.el-card {
+  background: var(--ct-panel);
+  border-color: var(--ct-border);
+  border-radius: var(--ct-radius);
+}
+
+.el-dialog {
+  border-radius: 16px;
+}
+
+.el-drawer__header {
+  margin-bottom: 0;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--ct-border);
+}
+
+/* ---------------- 页面切换过渡 ---------------- */
+
+.ct-fade-enter-active,
+.ct-fade-leave-active {
+  transition: opacity 0.18s ease, transform 0.2s ease;
+}
+
+.ct-fade-enter-from {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.ct-fade-leave-to {
+  opacity: 0;
+  transform: translateY(-4px);
+}
+
+/* ---------------- 打印 ---------------- */
+
+@media print {
+  .ct-no-print {
+    display: none !important;
+  }
+}
